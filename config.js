@@ -187,13 +187,13 @@ const SITE = {
      ===================================================================
      A friendly "currently" list. icon names: wrench · pen · folder · user */
   now: {
-    intro: "What I'm up to right now",
-    items: [
-      { icon: "folder", text: "Working on a project I'm genuinely excited about." }, // 👉 EDIT
-      { icon: "pen",    text: "Learning a new skill, a little bit every day." },
-      { icon: "user",   text: "Hoping to meet more people who care about their craft." },
-    ],
-  },
+  intro: "What I'm up to right now",
+  items: [
+    { icon: "briefcase", text: "Exploring opportunities to grow professionally and gain industry experience." },
+    { icon: "folder", text: "Exploring artificial intelligence and its real-world applications." },
+    { icon: "pen", text: "Continuing to learn, explore new ideas, and challenge myself." },
+  ],
+},
 
   /* ===================================================================
      ===== HIGHLIGHTS / STATS  ("by the numbers") — safe to delete ====
