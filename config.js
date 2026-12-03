@@ -369,14 +369,15 @@ const SITE = {
     ],
   },
 
-   /*
+   
 
   /* ===================================================================
      ===== WRITING  (optional blog/notes teasers) — safe to delete ====
      ===================================================================
      These are just static cards for now. The GROWING.md guide explains
      how to load real posts from a blog or notes app later. */
-  writing: {
+ /*
+   writing: {
     intro: "Notes & things I've written",
     items: [
       {
@@ -399,11 +400,13 @@ const SITE = {
       },
     ],
   },
+  */
 
   /* ===================================================================
      ===== TESTIMONIALS / REFERENCES  — safe to delete ================
      =================================================================== */
-  testimonials: {
+ /*
+   testimonials: {
     intro: "Kind words",
     items: [
       {
