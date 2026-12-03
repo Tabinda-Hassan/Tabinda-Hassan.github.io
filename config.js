@@ -85,7 +85,7 @@ const SITE = {
      Fill these in once your site is online. The url is the address
      people will visit (you get it from GitHub Pages — see the README). */
   site: {
-    url: "https://christian-y-wu.github.io/portfolio-starter-kit/",   // 👉 EDIT — your live web address
+    url: "https://tabinda-hassan.github.io/",   // 👉 EDIT — your live web address
     title: "Tabinda Hassan — Portfolio",              // 👉 EDIT — shows in the browser tab & Google
     description:                                          // 👉 EDIT — 1 sentence Google shows under your title
       "Welcome to my portfolio — my projects, my story, and how to get in touch.",
@@ -110,10 +110,10 @@ const SITE = {
     statusText: "Available for new opportunities",  // 👉 EDIT — e.g. "Based in your city" or "Open to freelance"
     statusOpen: true,                  // true = green dot, false = grey dot
     eyebrow: "Hi, my name is",         // the small line above your name
-    name: "Alex Doe",                  // 👉 EDIT — your full name
-    nameHighlight: "Doe",              // part of your name to underline in the accent colour ("" for none)
+    name: "Tabinda Hassan",                  // 👉 EDIT — your full name
+    nameHighlight: "Hassan",              // part of your name to underline in the accent colour ("" for none)
     tagline:                           // 👉 EDIT — one or two sentences about you
-      "Welcome to my corner of the web. I love creating things, learning new skills, and sharing the work I'm proud of. Have a look around.",
+      "Welcome to my corner of the web. I enjoy exploring ideas, discovering new things, and turning curiosity into something meaningful. This is a space for the things I create, the things I learn, and the journey in between. Have a look around.",
     typewriter: false,                 // OPTIONAL typing animation on the name (off under reduced-motion)
 
     // The two buttons under your tagline. The "href" jumps to a section.
