@@ -86,9 +86,9 @@ const SITE = {
      people will visit (you get it from GitHub Pages — see the README). */
   site: {
     url: "https://tabinda-hassan.github.io/",   // 👉 EDIT — your live web address
-    title: "Tabinda Hassan — Portfolio",              // 👉 EDIT — shows in the browser tab & Google
+    title: "Tabinda Hassan - Portfolio",              // 👉 EDIT — shows in the browser tab & Google
     description:                                          // 👉 EDIT — 1 sentence Google shows under your title
-      "Welcome to my portfolio — my projects, my story, and how to get in touch.",
+      "Welcome to my portfolio - my projects, my story, and how to get in touch.",
     ogImage: "assets/img/og-image.svg",   // 👉 EDIT — the picture shown when your link is shared (1200×630)
     locale: "en",                          // language code, e.g. "en", "pt", "da"
   },
