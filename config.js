@@ -128,7 +128,7 @@ const SITE = {
     // icon names: user · briefcase · graduation · wrench · folder · pen · map-pin · mail
     glanceTitle: "At a glance",
     glance: [
-      { icon: "map-pin",   label: "Based in",   value: "Your City",   href: "#about" },      // 👉 EDIT
+      { icon: "map-pin",   label: "Based in",   value: "Islamabad, Pakistan",   href: "#about" },      // 👉 EDIT
       { icon: "user",      label: "About",      value: "Who I am",    href: "#about" },      // 👉 EDIT
       { icon: "briefcase", label: "Experience", value: "My journey",  href: "#experience" }, // 👉 EDIT
       { icon: "folder",    label: "Projects",   value: "See my work", href: "#projects" },   // 👉 EDIT
