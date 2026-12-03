@@ -152,8 +152,8 @@ const SITE = {
     { id: "skills",       nav: "Skills",       show: true  },
     { id: "projects",     nav: "Projects",     show: true  },
     { id: "gallery",      nav: "Gallery",      show: true  },  // safe to delete · photo grid
-    { id: "writing",      nav: "Writing",      show: true  },  // safe to delete
-    { id: "testimonials", nav: "References",   show: true  },  // safe to delete
+    { id: "writing",      nav: "Writing",      show: false  },  // safe to delete
+    { id: "testimonials", nav: "References",   show: false  },  // safe to delete
     { id: "contact",      nav: "Contact",      show: true  },
   ],
 
@@ -247,8 +247,6 @@ const SITE = {
           "Gained practical understanding of sprint planning, task coordination, and team collaboration.",
         ],
       },
-      
-      },
     ],
   },
 
@@ -263,8 +261,8 @@ const SITE = {
         org: "Riphah International University",             // 👉 EDIT
         dates: "2022-2026",               // 👉 EDIT
         logo: "",
-        bullets: ["Built a strong foundation in computing while exploring different areas of technology."],
-        bullets: ["Collaborated on academic projects and gained practical, hands-on experience."],
+        bullets: [ "Built a strong foundation in computing while exploring different areas of technology.",
+                   "Collaborated on academic projects and gained practical, hands-on experience." ],
       },
       {
         title: "Hifz-e-Quran",
@@ -286,7 +284,7 @@ const SITE = {
     intro: "What I bring to the table",
     groups: [
       { name: "Technical Skills", items: ["Kotlin", "Java", "Python", "SQL", "PostgreSQL", "MongoDB", "REST APIs"] }, // 👉 EDIT
-      { name: "Tools & Technologies", items: ["MS Word, Excel, PowerPoint" "Android Studio", "Jetpack Compose", "Docker", "Kubernetes", "GitHub"] },          // 👉 EDIT
+      { name: "Tools & Technologies", items: ["MS Word, Excel, PowerPoint", "Android Studio", "Jetpack Compose", "Docker", "Kubernetes", "GitHub"] },          // 👉 EDIT
       { name: "Areas of Knowledge", items: ["Artificial Intelligence", "Database Systems", "Software Testing", "Networking", "Project Management"] },                                            // 👉 EDIT
       { name: "Professional Skills", items: ["Communication", "Teamwork", "Problem-solving", "Leadership", "Mentoring", "Organisation"] },                              // 👉 EDIT
       { name: "Languages", items: ["Urdu", "English", "Punjabi", "Spanish"]},
