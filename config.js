@@ -266,18 +266,20 @@ const SITE = {
     intro: "Where I studied",
     items: [
       {
-        title: "Bachelor's Degree",         // 👉 EDIT
-        org: "City University",             // 👉 EDIT
-        dates: "2015 — 2019",               // 👉 EDIT
+        title: "Bachelor of Science in Computer Science",         // 👉 EDIT
+        org: "Riphah International University",             // 👉 EDIT
+        dates: "2022-2026",               // 👉 EDIT
         logo: "",
-        bullets: ["Studied a subject I loved and made friends for life."],
+        bullets: ["Built a strong foundation in computing while exploring different areas of technology."],
+        bullets: ["Collaborated on academic projects and gained practical, hands-on experience."],
       },
       {
-        title: "Online Certificate",
-        org: "An Online Academy",
-        dates: "2021",
+        title: "Hifz-e-Quran",
+        org: "Al-Syeda Fatima Academy",
+        dates: "2017",
         logo: "",
-        bullets: [],
+        bullets: ["Memorised the Holy Quran successfully with Grade A",
+],
       },
     ],
   },
