@@ -86,9 +86,9 @@ const SITE = {
      people will visit (you get it from GitHub Pages — see the README). */
   site: {
     url: "https://christian-y-wu.github.io/portfolio-starter-kit/",   // 👉 EDIT — your live web address
-    title: "Alex Doe — Personal Portfolio",              // 👉 EDIT — shows in the browser tab & Google
+    title: "Tabinda Hassan — Portfolio",              // 👉 EDIT — shows in the browser tab & Google
     description:                                          // 👉 EDIT — 1 sentence Google shows under your title
-      "Welcome to my personal portfolio — my projects, my story, and how to get in touch.",
+      "Welcome to my portfolio — my projects, my story, and how to get in touch.",
     ogImage: "assets/img/og-image.svg",   // 👉 EDIT — the picture shown when your link is shared (1200×630)
     locale: "en",                          // language code, e.g. "en", "pt", "da"
   },
@@ -97,7 +97,7 @@ const SITE = {
      ===== NAVBAR  (the bar pinned to the top) ========================
      =================================================================== */
   nav: {
-    brand: "Alex Doe",       // 👉 EDIT — your name or logo text (top-left)
+    brand: "Tabinda Hassan",       // 👉 EDIT — your name or logo text (top-left)
     showThemeToggle: true,   // the light/dark switch
     showDotRail: true,       // the little dots on the right that show which section you're in (set false to hide)
     commandPalette: true,    // the quick search (press Ctrl/⌘ + K or "/") — jump anywhere, switch theme, copy email
