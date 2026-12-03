@@ -429,8 +429,8 @@ const SITE = {
   contact: {
     intro: "Say hello",
     heading: "Let's connect",                       // 👉 EDIT
-    text: "I'm always happy to chat — about work, ideas, or just to say hi. Drop me a line and I'll get back to you.", // 👉 EDIT
-    email: "hello@example.com",                     // 👉 EDIT — your email address
+    text: "I'm always happy to chat - about work, ideas, or just to say hi. Drop me a line and I'll get back to you.", // 👉 EDIT
+    email: "tabinda.hassan12@gmail.com",                     // 👉 EDIT — your email address
     emailButtonLabel: "Send me an email",
 
     // OPTIONAL contact form (an add-on). It is OFF by default because it
@@ -453,7 +453,7 @@ const SITE = {
     // repo so visitors can see the code or give it a ⭐. Set url to "" to hide.
     repo: {
       label: "View the code on GitHub",     // 👉 EDIT
-      url: "https://github.com/your-username/your-repo",  // 👉 EDIT — your repo (or "" to hide)
+      url: "https://github.com/Tabinda-Hassan/Tabinda-Hassan.github.io",  // 👉 EDIT — your repo (or "" to hide)
     },
     showCredit: true,   // the small "Built with the Starter portfolio template" line — set false to remove
   },
@@ -467,11 +467,11 @@ const SITE = {
        bluesky · youtube · codepen · globe (website) · mail (email)
      For "mail", write the address with mailto:  — see below. */
   social: [
-    { icon: "github",   label: "GitHub",   url: "https://github.com/your-username" },   // 👉 EDIT
-    { icon: "linkedin", label: "LinkedIn", url: "https://linkedin.com/in/your-name" },  // 👉 EDIT
+    { icon: "github",   label: "GitHub",   url: "https://github.com/Tabinda-Hassan" },   // 👉 EDIT
+    { icon: "linkedin", label: "LinkedIn", url: "https://linkedin.com/in/tabinda-hassan" },  // 👉 EDIT
     { icon: "instagram",label: "Instagram",url: "https://instagram.com/your-handle" },  // 👉 EDIT
     { icon: "globe",    label: "Website",  url: "" },                                    // 👉 EDIT (add a url to show)
-    { icon: "mail",     label: "Email",    url: "mailto:hello@example.com" },            // 👉 EDIT
+    { icon: "mail",     label: "Email",    url: "tabinda.hassan12@gmail.com" },            // 👉 EDIT
   ],
 
 };
