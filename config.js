@@ -167,17 +167,18 @@ const SITE = {
     // Each item in this list becomes a paragraph. Write a few genuine
     // sentences about yourself. Add or remove paragraphs freely.
     paragraphs: [
-      "Hi, I'm Alex! I'm a curious person who loves learning new things, working on creative projects, and spending time with good people.",
-      "I care about doing thoughtful work and leaving things a little better than I found them. Away from the desk you'll usually find me reading, outdoors, or planning a small adventure.",
-      "This is my little corner of the internet — thanks for stopping by.",
+      "Hi, I'm Tabinda! Someone who enjoys exploring ideas, learning new things, and understanding how the world around me works.",
+      "I'm interested in technology and the possibilities it creates. I enjoy discovering new fields, taking on challenges, and turning what I learn into something meaningful.",
+      "Away from the desk, you'll usually find me sketching, journaling, going on outings, or planning a small adventure.",
+      "Thanks for visiting my little corner of the web!",
     ],
-    interests: ["Learning", "Travel", "Photography", "Music", "Reading", "Volunteering"], // 👉 EDIT — your tag chips
+    interests: ["AI", "Technology", "Journaling", "Movies", "Travel", "Exploring New Places"], // 👉 EDIT — your tag chips
     // Optional quick facts. Delete a line to hide it, or set quickFacts: [] to hide all.
     quickFacts: [
-      { label: "Location",  value: "Your City, Country" },  // 👉 EDIT
-      { label: "Pronouns",  value: "they/them" },           // 👉 EDIT (or delete this line)
-      { label: "Languages", value: "English" },             // 👉 EDIT
-      { label: "Email",     value: "hello@example.com" },   // 👉 EDIT
+      { label: "Location",  value: "Islamabad, Pakistan" },  // 👉 EDIT
+      { label: "Pronouns",  value: "she/her" },           // 👉 EDIT (or delete this line)
+      { label: "Languages", value: "Urdu, English, Punjabi, Spanish" },             // 👉 EDIT
+      { label: "Email",     value: "tabinda.hassan12@gmail.com" },   // 👉 EDIT
     ],
   },
 
