@@ -111,7 +111,7 @@ const SITE = {
     statusOpen: true,                  // true = green dot, false = grey dot
     eyebrow: "Hi, my name is",         // the small line above your name
     name: "Tabinda Hassan",                  // 👉 EDIT — your full name
-    nameHighlight: "Hassan",              // part of your name to underline in the accent colour ("" for none)
+    nameHighlight: "",              // part of your name to underline in the accent colour ("" for none)
     tagline:                           // 👉 EDIT — one or two sentences about you
       "Welcome to my corner of the web. I enjoy exploring ideas, discovering new things, and turning curiosity into something meaningful. This is a space for the things I create, the things I learn, and the journey in between. Have a look around.",
     typewriter: false,                 // OPTIONAL typing animation on the name (off under reduced-motion)
