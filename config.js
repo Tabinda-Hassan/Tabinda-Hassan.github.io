@@ -227,34 +227,27 @@ const SITE = {
     intro: "Where I've spent my time",
     items: [
       {
-        title: "Project Coordinator",                 // 👉 EDIT
-        org: "Evergreen Studio",                      // 👉 EDIT
-        dates: "2022 — Present",                      // 👉 EDIT
+        title: "ICT Intern",                 // 👉 EDIT
+        org: "Pakistan Telecommunication Authority",                      // 👉 EDIT
+        dates: "June 2, 2026 - Aug 7, 2026",                      // 👉 EDIT
         logo: "",
         bullets: [
-          "Helped plan and run projects from first idea to finished result.",
-          "Brought a calmer, simpler way of working to a busy team.",
-          "Grew the community around what we do.",
+          "Gained hands-on experience with Database Systems, AI Chatbot, Networking, Linux, and Software Testing",
+          "Gained professional exposure through interactions with experienced officers, learning from their guidance and practical insights.",
+          "Supported and mentored incoming interns, helping them understand the workplace and internship activities.",
         ],
       },
       {
-        title: "Team Member",
-        org: "Northwind Co.",
-        dates: "2020 — 2022",
+        title: "Project Management/Scrum Master",
+        org: "Code Hub Systems (Pvt Ltd)",
+        dates: "July 2024 - Aug 2024",
         logo: "",
         bullets: [
-          "Supported the team across a bit of everything.",
-          "Learned to work closely with people in lots of different roles.",
+          "Learned Agile project management principles and the Scrum framework.",
+          "Gained practical understanding of sprint planning, task coordination, and team collaboration.",
         ],
       },
-      {
-        title: "Volunteer",
-        org: "Local Community Group",
-        dates: "2019 — 2020",
-        logo: "",
-        bullets: [
-          "Organised events and lent a hand wherever it was needed.",
-        ],
+      
       },
     ],
   },
@@ -292,10 +285,11 @@ const SITE = {
   skills: {
     intro: "What I bring to the table",
     groups: [
-      { name: "Strengths", items: ["Communication", "Teamwork", "Problem-solving", "Organisation"] }, // 👉 EDIT
-      { name: "Tools",     items: ["Office suite", "Email & calendars", "Notion", "Canva"] },          // 👉 EDIT
-      { name: "Languages", items: ["English", "Spanish"] },                                            // 👉 EDIT
-      { name: "Interests", items: ["Design", "Writing", "Photography"] },                              // 👉 EDIT
+      { name: "Technical Skills", items: ["Kotlin", "Java", "Python", "SQL", "PostgreSQL", "MongoDB", "REST APIs"] }, // 👉 EDIT
+      { name: "Tools & Technologies", items: ["MS Word, Excel, PowerPoint" "Android Studio", "Jetpack Compose", "Docker", "Kubernetes", "GitHub"] },          // 👉 EDIT
+      { name: "Areas of Knowledge", items: ["Artificial Intelligence", "Database Systems", "Software Testing", "Networking", "Project Management"] },                                            // 👉 EDIT
+      { name: "Professional Skills", items: ["Communication", "Teamwork", "Problem-solving", "Leadership", "Mentoring", "Organisation"] },                              // 👉 EDIT
+      { name: "Languages", items: ["Urdu", "English", "Punjabi", "Spanish"]},
     ],
   },
 
