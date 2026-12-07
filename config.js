@@ -322,7 +322,9 @@ const SITE = {
           { type: "source", label: "Details",     url: "https://github.com/MaryumShakeel/AirGO-FYP_BSCS.git" },             // 👉 EDIT
         ],
       },
-      {
+    
+       /*
+       {
         featured: false,
         title: "Personal Blog",
         description:
@@ -346,6 +348,8 @@ const SITE = {
           { type: "source", label: "Source",       url: "" },
         ],
       },
+*/
+      
     ],
   },
 
