@@ -151,7 +151,7 @@ const SITE = {
     { id: "education",    nav: "Education",     show: true  },
     { id: "skills",       nav: "Skills",       show: true  },
     { id: "projects",     nav: "Projects",     show: true  },
-    { id: "gallery",      nav: "Gallery",      show: true  },  // safe to delete · photo grid
+    { id: "gallery",      nav: "Gallery",      show: false  },  // safe to delete · photo grid
     { id: "writing",      nav: "Writing",      show: false  },  // safe to delete
     { id: "testimonials", nav: "References",   show: false  },  // safe to delete
     { id: "contact",      nav: "Contact",      show: true  },
