@@ -151,7 +151,7 @@ const SITE = {
     { id: "education",    nav: "Education",     show: true  },
     { id: "skills",       nav: "Skills",       show: true  },
     { id: "projects",     nav: "Projects",     show: true  },
-    { id: "gallery",      nav: "Gallery",      show: false  },  // safe to delete · photo grid
+    { id: "gallery",      nav: "Gallery",      show: true  },  // safe to delete · photo grid
     { id: "writing",      nav: "Writing",      show: false  },  // safe to delete
     { id: "testimonials", nav: "References",   show: false  },  // safe to delete
     { id: "contact",      nav: "Contact",      show: true  },
@@ -364,6 +364,8 @@ const SITE = {
   gallery: {
    intro: "A closer look at the AirGO application",
     items: [
+
+   /*
       { image: "assets/airgo/airgo-1.jpg", caption: "AirGO-Screen 1" },
       { image: "assets/airgo/airgo-2.jpg", caption: "" },
       { image: "assets/airgo/airgo-3.jpg", caption: "" },
@@ -384,6 +386,7 @@ const SITE = {
       { image: "assets/airgo/airgo-18.jpg", caption: "" },
       { image: "assets/airgo/airgo-19.jpg", caption: "" },
       { image: "assets/airgo/airgo-20.jpg", caption: "" },
+      */
     ],
   },
 
