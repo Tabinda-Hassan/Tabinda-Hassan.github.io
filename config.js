@@ -103,6 +103,10 @@ const SITE = {
     commandPalette: true,    // the quick search (press Ctrl/⌘ + K or "/") — jump anywhere, switch theme, copy email
   },
 
+
+
+   
+
   /* ===================================================================
      ===== HERO  (the big first screen — your headline moment) ========
      =================================================================== */
