@@ -151,7 +151,7 @@ const SITE = {
     { id: "education",    nav: "Education",     show: true  },
     { id: "skills",       nav: "Skills",       show: true  },
     { id: "projects",     nav: "Projects",     show: true  },
-    { id: "gallery",      nav: "Gallery",      show: true  },  // safe to delete · photo grid
+    { id: "gallery",      nav: "Gallery",      show: false  },  // safe to delete · photo grid
     { id: "writing",      nav: "Writing",      show: false  },  // safe to delete
     { id: "testimonials", nav: "References",   show: false  },  // safe to delete
     { id: "contact",      nav: "Contact",      show: true  },
@@ -320,6 +320,7 @@ const SITE = {
         tags: ["Artificial Intelligence", "Android Development", "Kotlin", "DJI SDK", "Node.js", "MongoDB"],     // 👉 EDIT
         links: [
           { type: "source", label: "Details",     url: "https://github.com/MaryumShakeel/AirGO-FYP_BSCS.git" },             // 👉 EDIT
+          { type: "demo", label: "View App Screenshots", url: "airgo-gallery.html" },
         ],
       },
     
