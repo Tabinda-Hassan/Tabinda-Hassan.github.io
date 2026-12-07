@@ -357,14 +357,28 @@ const SITE = {
        image   · the picture path
        caption · OPTIONAL — shown under the photo and in the viewer ("" hides it) */
   gallery: {
-    intro: "A few moments & visuals",
+   intro: "A closer look at the AirGO application",
     items: [
-      { image: "assets/img/gallery-1.svg", caption: "Add a caption — or leave it blank" }, // 👉 EDIT
-      { image: "assets/img/gallery-2.svg", caption: "Click a photo to enlarge it" },
-      { image: "assets/img/gallery-3.svg", caption: "" },
-      { image: "assets/img/gallery-4.svg", caption: "Swap these for your own pictures" },
-      { image: "assets/img/gallery-5.svg", caption: "" },
-      { image: "assets/img/gallery-6.svg", caption: "Add or remove as many as you like" },
+      { image: "assets/airgo/airgo-1.jpg", caption: "AirGO-Screen 1" },
+      { image: "assets/airgo/airgo-2.jpg", caption: "" },
+      { image: "assets/airgo/airgo-3.jpg", caption: "" },
+      { image: "assets/airgo/airgo-4.jpg", caption: "" },
+      { image: "assets/airgo/airgo-5.jpg", caption: "" },
+      { image: "assets/airgo/airgo-6.jpg", caption: "" },
+      { image: "assets/airgo/airgo-7.jpg", caption: "" },
+      { image: "assets/airgo/airgo-8.jpg", caption: "" },
+      { image: "assets/airgo/airgo-9.jpg", caption: "" },
+      { image: "assets/airgo/airgo-10.jpg", caption: "" },
+      { image: "assets/airgo/airgo-11.jpg", caption: "" },
+      { image: "assets/airgo/airgo-12.jpg", caption: "" },
+      { image: "assets/airgo/airgo-13.jpg", caption: "" },
+      { image: "assets/airgo/airgo-14.jpg", caption: "" },
+      { image: "assets/airgo/airgo-15.jpg", caption: "" },
+      { image: "assets/airgo/airgo-16.jpg", caption: "" },
+      { image: "assets/airgo/airgo-17.jpg", caption: "" },
+      { image: "assets/airgo/airgo-18.jpg", caption: "" },
+      { image: "assets/airgo/airgo-19.jpg", caption: "" },
+      { image: "assets/airgo/airgo-20.jpg", caption: "" },
     ],
   },
 
