@@ -291,6 +291,8 @@ const SITE = {
     ],
   },
 
+
+   
   /* ===================================================================
      ===== PROJECTS  (your work — the star of the show) ===============
      ===================================================================
@@ -311,14 +313,15 @@ const SITE = {
     items: [
       {
         featured: true,
-        title: "Community Recipe Book",                               // 👉 EDIT
+        title: "AirGO - AI-Driven Drone Delivery System",                               // 👉 EDIT
         description:                                                  // 👉 EDIT
-          "A collaborative cookbook bringing together favourite recipes from friends and neighbours. I gathered the contributions and designed the layout — my proudest little side project.",
+          "AirGO is an on-demand drone delivery application that puts the delivery process in the user's hands. 
+           From requesting a drone to tracking delivery progress, the app brings together an intuitive interface, 
+         real-time communication, intelligent route planning, and AI-powered obstacle detection to create a connected delivery experience.",
         image: "assets/img/project-1.svg",                           // 👉 EDIT — 1200×750 works well
-        tags: ["Design", "Community", "Writing"],                    // 👉 EDIT
+        tags: ["Artificial Intelligence", "Android Development", "Kotlin", "DJI SDK", "Node.js", "MongoDB"],     // 👉 EDIT
         links: [
-          { type: "demo",   label: "Take a look", url: "https://example.com" },             // 👉 EDIT
-          { type: "source", label: "Details",     url: "https://example.com" },             // 👉 EDIT
+          { type: "source", label: "Details",     url: "https://github.com/MaryumShakeel/AirGO-FYP_BSCS.git" },             // 👉 EDIT
         ],
       },
       {
