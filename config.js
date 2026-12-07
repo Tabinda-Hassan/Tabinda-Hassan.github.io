@@ -316,7 +316,7 @@ const SITE = {
         title: "AirGO - AI-Driven Drone Delivery System",                               // 👉 EDIT
         description:                                                  // 👉 EDIT
           "AirGO is an on-demand drone delivery application that puts the delivery process in the user's hands. From requesting a drone to tracking delivery progress, the app brings together an intuitive interface, real-time communication, intelligent route planning, and AI-powered obstacle detection to create a connected delivery experience.",
-        image: "assets/airgo/airgo-1.jpg",                           // 👉 EDIT — 1200×750 works well
+        image: "assets/airgo/airgo.jpg",                           // 👉 EDIT — 1200×750 works well
         tags: ["Artificial Intelligence", "Android Development", "Kotlin", "DJI SDK", "Node.js", "MongoDB"],     // 👉 EDIT
         links: [
           { type: "source", label: "Details",     url: "https://github.com/MaryumShakeel/AirGO-FYP_BSCS.git" },             // 👉 EDIT
