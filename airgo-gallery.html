@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AirGO App Screenshots | Tabinda Hassan</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 40px 6%;
+      font-family: Arial, sans-serif;
+      background: #f5f6f8;
+      color: #202938;
+    }
+
+    .back {
+      color: #52647d;
+      text-decoration: none;
+    }
+
+    h1 {
+      margin: 35px 0 10px;
+      font-size: 32px;
+    }
+
+    .intro {
+      color: #64748b;
+      margin-bottom: 30px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 18px;
+    }
+
+    .gallery img {
+      width: 100%;
+      display: block;
+      border-radius: 12px;
+      cursor: pointer;
+      background: white;
+      box-shadow: 0 4px 14px #00000012;
+      transition: transform 0.2s;
+    }
+
+    .gallery img:hover {
+      transform: translateY(-4px);
+    }
+
+    dialog {
+      border: 0;
+      padding: 12px;
+      border-radius: 12px;
+      max-width: 90vw;
+      max-height: 90vh;
+      background: #111827;
+    }
+
+    dialog::backdrop {
+      background: #000000df;
+    }
+
+    dialog img {
+      display: block;
+      max-width: 85vw;
+      max-height: 82vh;
+      object-fit: contain;
+    }
+
+    dialog button {
+      display: block;
+      margin: 0 0 10px auto;
+      border: 0;
+      background: transparent;
+      color: white;
+      font-size: 24px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="back" href="index.html#projects">← Back to Portfolio</a>
+
+  <h1>AirGO — App Screenshots</h1>
+  <p class="intro">
+    Explore the screens and features of the AirGO drone delivery application.
+  </p>
+
+  <div class="gallery" id="gallery"></div>
+
+  <dialog id="viewer">
+    <button id="close" aria-label="Close">✕</button>
+    <img id="largeImage" src="" alt="AirGO application screenshot">
+  </dialog>
+
+  <script>
+    const gallery = document.getElementById("gallery");
+    const viewer = document.getElementById("viewer");
+    const largeImage = document.getElementById("largeImage");
+
+    for (let i = 1; i <= 20; i++) {
+      const img = document.createElement("img");
+
+      img.src = `assets/airgo/airgo-${i}.jpg`;
+      img.alt = `AirGO App Screen ${i}`;
+      img.loading = "lazy";
+
+      img.addEventListener("click", function () {
+        largeImage.src = img.src;
+        viewer.showModal();
+      });
+
+      gallery.appendChild(img);
+    }
+
+    document.getElementById("close").addEventListener("click", function () {
+      viewer.close();
+    });
+
+    viewer.addEventListener("click", function (event) {
+      if (event.target === viewer) viewer.close();
+    });
+  </script>
+
+</body>
+</html>
